@@ -1,0 +1,707 @@
+{
+  "id": "routine-backup-1790897737756",
+  "timestamp": "2026-10-01T23:35:37.756Z",
+  "type": "routine",
+  "triggerReason": "initial_test_verification",
+  "recordCounts": {
+    "clients": 1,
+    "intakes": 0,
+    "users": 0,
+    "dbCollections": 2,
+    "auditLogs": 0
+  },
+  "clients": [
+    {
+      "id": "TEST-1",
+      "name": "Verification"
+    }
+  ],
+  "intakes": [],
+  "systemState": {},
+  "users": [],
+  "auditLogs": [],
+  "dbSnapshot": {
+    "helpdesk_configurations": {
+      "global_settings": {
+        "welcomeMessage": "Hello! Welcome to WeVerify Live Support. How can we assist you with compliance or verifications today?",
+        "botName": "WeVerify Co-Pilot",
+        "autopilot": true,
+        "operatorUsername": "admin",
+        "operatorPassword": "password123",
+        "groundingFaqs": "Q: What is WeVerify?\nA: WeVerify (weverify.works) is a leading blockchain-secured identity and compliance verification platform. We offer instant, tamper-proof verifications for employment, residential lease agreements, and income/assets with forensic accuracy.\n\nQ: How do I submit a return form?\nA: You can submit verifications returns directly on our Helpdesk portal (under the \"Submit Return\" tab) with a valid Reference ID (e.g., WV-12345678) in the Verification Hub.\n\nQ: How can I buy credits or tokens?\nA: Institutions and business clients can purchase tokens under their secure \"Client Portal\". Unregistered users can sign up and choose a plan (such as standard trial) which includes direct credit options.\n\nQ: Who is AMPCG LLP?\nA: AMPCG LLP is our compliance audit division. They manage LIHTC, housing subsidy programs, HUD validation, and comprehensive financial audits."
+      }
+    },
+    "system": {
+      "app_state": {
+        "complianceBinItems": [
+          {
+            "id": "HOPWA-1783826421502",
+            "clientName": "Applicant name",
+            "submissionDate": "2026-07-12T03:20:21.502Z",
+            "status": "Approved",
+            "packetData": {
+              "applicantName": "Applicant name",
+              "dob": "2000-01-01",
+              "ssn": "1234",
+              "phone": "1234567",
+              "email": "helpdesk@weverify.works",
+              "address": "234567",
+              "householdSize": 1,
+              "monthlyIncome": "",
+              "hivStatusVerified": true,
+              "consentGiven": true
+            }
+          }
+        ],
+        "virtualAssistantEnabled": true,
+        "users": [
+          {
+            "id": 1,
+            "name": "A.M.L. Penn",
+            "role": "admin",
+            "empId": "ADMIN-01",
+            "username": "ampenn",
+            "email": "weverify.works@gmail.com",
+            "password": "ampenn",
+            "pin": "2024",
+            "hasOnboarded": true,
+            "w9Completed": true,
+            "employmentStatus": "Active",
+            "employmentType": "Salaried Employee",
+            "position": "Admin"
+          }
+        ],
+        "workLogs": [],
+        "invoices": [],
+        "bills": [],
+        "leads": [],
+        "contacts": [],
+        "events": [],
+        "tasks": [
+          {
+            "title": "Daily Performance Update",
+            "description": "MANDATORY: Submit your session summary for operational reconciliation.",
+            "dueDate": "2026-07-12",
+            "isAllDay": true,
+            "priority": "Medium",
+            "status": "Completed",
+            "id": "task-auto-1781553831138-0.7144771217722262",
+            "userId": 1,
+            "createdAt": "2026-07-12T20:03:51.138Z"
+          },
+          {
+            "title": "CRITICAL: Advance System Date",
+            "description": "MANDATORY: Advance the system environment to match the current business date to avoid functional lockout.",
+            "dueDate": "2026-07-12",
+            "isAllDay": true,
+            "priority": "High",
+            "status": "Completed",
+            "id": "task-auto-1781553831138-0.41576405426785834",
+            "userId": 1,
+            "createdAt": "2026-07-12T20:03:51.138Z"
+          },
+          {
+            "title": "Daily Performance Update",
+            "description": "MANDATORY: Submit your session summary for operational reconciliation.",
+            "dueDate": "2026-06-13",
+            "isAllDay": true,
+            "priority": "Medium",
+            "status": "Completed",
+            "id": "task-auto-1781322747883-0.5455620814864676",
+            "userId": 1,
+            "createdAt": "2026-06-13T03:52:27.883Z"
+          }
+        ],
+        "announcements": [
+          {
+            "id": -1,
+            "title": "Today's Inspiration",
+            "content": "“For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope.” — Jeremiah 29:11",
+            "timestamp": "2026-07-12T03:01:40.631Z",
+            "type": "standard"
+          }
+        ],
+        "inboxEmails": [
+          {
+            "id": "EML-SYS-1783546158070",
+            "from": "system@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 0,
+            "subject": "[URGENT] System Synchronization Report - 2026-07-08",
+            "body": "The automated synchronization protocol has completed. All nodes are reporting active status. Please review the daily ledger for any anomalies.",
+            "timestamp": "2026-07-08T21:29:18.070Z",
+            "read": false
+          },
+          {
+            "id": "EML-SUP-1783546158071",
+            "from": "supervisor@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 1,
+            "subject": "Daily Compliance Audit - 2026-07-08",
+            "body": "All compliance checks passed for the current operational cycle. No critical violations detected.",
+            "timestamp": "2026-07-08T21:29:18.070Z",
+            "read": false
+          },
+          {
+            "id": "EML-SYS-1781553822166",
+            "from": "system@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 0,
+            "subject": "[URGENT] System Synchronization Report - 2026-06-15",
+            "body": "The automated synchronization protocol has completed. All nodes are reporting active status. Please review the daily ledger for any anomalies.",
+            "timestamp": "2026-06-15T20:03:42.166Z",
+            "read": false
+          },
+          {
+            "id": "EML-SUP-1781553822167",
+            "from": "supervisor@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 1,
+            "subject": "Daily Compliance Audit - 2026-06-15",
+            "body": "All compliance checks passed for the current operational cycle. No critical violations detected.",
+            "timestamp": "2026-06-15T20:03:42.166Z",
+            "read": false
+          },
+          {
+            "id": "EML-SYS-1781349776840",
+            "from": "system@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 0,
+            "subject": "[URGENT] System Synchronization Report - 2026-06-13",
+            "body": "The automated synchronization protocol has completed. All nodes are reporting active status. Please review the daily ledger for any anomalies.",
+            "timestamp": "2026-06-13T11:22:56.840Z",
+            "read": false
+          },
+          {
+            "id": "EML-SUP-1781349776841",
+            "from": "supervisor@ampcgllp.com",
+            "to": "ampenn@ampcgllp.com",
+            "senderId": 1,
+            "subject": "Daily Compliance Audit - 2026-06-13",
+            "body": "All compliance checks passed for the current operational cycle. No critical violations detected.",
+            "timestamp": "2026-06-13T11:22:56.840Z",
+            "read": false
+          }
+        ],
+        "sentEmails": [],
+        "trashEmails": [],
+        "commissionRequests": [],
+        "payAdjustments": [],
+        "citations": [],
+        "credentials": [],
+        "irReports": [
+          {
+            "category": "Other / Misc",
+            "details": "AUTOMOBILE Accident 6.19.24 Current Litigations\n202638033 - PENN, ANDRE v SALVADOR, GARCIA J\n\nExhibits Submitted 7.5.26 >> Rejected with the following comments  \n**** Please provide a cover letter. Documents submitted are too small/large, resubmit with document page size 8.5 x 11. Please click on ‘Copy this envelope’ before resubmitting your filing to retain your docket date. Exhibits need to be labeled on the Documents itself or a paper slip needs to be in front of each one. R.Aguilar \n\n**if i add the requested letter (in my opinion not necessary) the document will be too large to upload... the document as it is was loaded and submitted. Consider Possible (Torches interferance)\n\nAnd Civil Claim Involving Whistle Blower Retaliation \n202639558 - PENN, ANDRE vs. HORTON, TAMARA (D/B/A ALFREDO MENDOZA)\n\n\nStarted Litigations after awaiting response from legal council at the time . Status of Limitations was rapidly nearing and nothing had been filed in regards to the claim. \n\nNotation - During these Processes the Noticed; and or recognized removal or interaction with any parcel items. Targeted Items ....Police Report was filed (attached) additional report pending Most recent item recognized missing == AP110011381 most current operating watch devise ... was located within small remote safety box. \n\nSecond Registered Box temporary storage at 10250 location \n\n-------------------------------------------------------------------------------------------------------------------\nCurrent Litigations pertaining to the Issues Referenced herein. \n802 Marne Location & ALL Registered/Logged \nALL Devices @ location at Date of Police report.",
+            "authorId": 1,
+            "id": "IR-1783546192056",
+            "reportDate": "2026-07-08T21:29:52.056Z"
+          }
+        ],
+        "inspections": [],
+        "closeoutRequests": [],
+        "managedFiles": [],
+        "folders": [],
+        "notifications": [
+          {
+            "id": "backup-1783827017909",
+            "text": "System backup created by A.M.L. Penn.",
+            "type": "success",
+            "read": false,
+            "timestamp": "2026-07-12T03:30:17.910Z"
+          }
+        ],
+        "timeClockEntries": [
+          {
+            "id": "tc-1781322773877",
+            "userId": 1,
+            "date": "2026-06-13",
+            "timeIn": "2026-06-13T03:52:53.877Z",
+            "timeOut": "2026-06-13T11:23:09.730Z",
+            "status": "Pending"
+          },
+          {
+            "id": "tc-1781349836694",
+            "userId": 1,
+            "date": "2026-06-13",
+            "timeIn": "2026-06-13T11:23:56.694Z",
+            "timeOut": "2026-06-15T20:05:13.343Z",
+            "status": "Pending"
+          },
+          {
+            "id": "tc-1781554042167",
+            "userId": 1,
+            "date": "2026-07-12",
+            "timeIn": "2026-06-15T20:07:22.167Z",
+            "timeOut": null,
+            "status": "Pending"
+          }
+        ],
+        "dayAdvancementLogs": [
+          {
+            "id": "adv-1781553830839",
+            "timestamp": "2026-06-15T20:03:50.839Z",
+            "adminName": "A.M.L. Penn",
+            "previousDate": "2026-06-13",
+            "newDate": "2026-07-12"
+          }
+        ],
+        "workflowItems": [],
+        "emailServiceStatus": "ok",
+        "cards": [],
+        "systemLogs": [
+          {
+            "id": "log-1783546192057",
+            "timestamp": "2026-07-12T21:29:52.057Z",
+            "origin": "A.M.L. Penn",
+            "category": "Incident Report",
+            "details": "Submitted new Incident Report: Other / Misc"
+          },
+          {
+            "id": "log-1783546158071",
+            "timestamp": "2026-07-08T21:29:18.071Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Portal data synchronized with cloud."
+          },
+          {
+            "id": "log-1783546158071",
+            "timestamp": "2026-07-08T21:29:18.071Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Mailbox synchronized with central server."
+          },
+          {
+            "id": "log-1781553915855",
+            "timestamp": "2026-07-12T20:05:15.855Z",
+            "origin": "A.M.L. Penn",
+            "category": "Time Clock",
+            "details": "User A.M.L. Penn clocked out."
+          },
+          {
+            "id": "log-1781553830839",
+            "timestamp": "2026-06-13T20:03:50.839Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "System date advanced to 2026-07-12"
+          },
+          {
+            "id": "log-1781553822168",
+            "timestamp": "2026-06-13T20:03:42.168Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Portal data synchronized with cloud."
+          },
+          {
+            "id": "log-1781553822168",
+            "timestamp": "2026-06-13T20:03:42.168Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Mailbox synchronized with central server."
+          },
+          {
+            "id": "log-1781349789878",
+            "timestamp": "2026-06-13T11:23:09.878Z",
+            "origin": "A.M.L. Penn",
+            "category": "Time Clock",
+            "details": "User A.M.L. Penn clocked out."
+          },
+          {
+            "id": "log-1781349776841",
+            "timestamp": "2026-06-13T11:22:56.841Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Portal data synchronized with cloud."
+          },
+          {
+            "id": "log-1781349776841",
+            "timestamp": "2026-06-13T11:22:56.841Z",
+            "origin": "A.M.L. Penn",
+            "category": "System",
+            "details": "Mailbox synchronized with central server."
+          },
+          {
+            "id": "log-1781322747551",
+            "timestamp": "2026-06-13T03:52:27.551Z",
+            "origin": "System",
+            "category": "Security",
+            "details": "Session authenticated for A.M.L. Penn via 2FA."
+          }
+        ],
+        "accessLogs": [],
+        "isPortalLocked": false,
+        "lastPayoutRunDate": null,
+        "payrollHistory": [],
+        "lastBackupDate": "2026-07-12T03:30:24.887Z",
+        "backups": [
+          {
+            "id": "backup-1783827024887",
+            "timestamp": "2026-07-12T03:30:24.887Z",
+            "adminName": "A.M.L. Penn",
+            "key": "ampcg-data-backup-2026-07-12T03:30:24.887Z"
+          },
+          {
+            "id": "backup-1783827017897",
+            "timestamp": "2026-07-12T03:30:17.897Z",
+            "adminName": "A.M.L. Penn",
+            "key": "ampcg-data-backup-2026-07-12T03:30:17.897Z"
+          }
+        ],
+        "currentSystemDate": "2026-07-12",
+        "emailServiceEndpoint": "/api/email/send",
+        "sheetsServiceEndpoint": "",
+        "intakeFormEndpoint": "",
+        "irSheetEmbedUrl": "",
+        "storageEndpoint": "",
+        "advanceDirectiveFormEndpoint": "",
+        "workflowInboxEmbedUrl": "",
+        "policyAgreementFormEndpoint": "",
+        "emailBccAddress": "",
+        "agentGroups": [],
+        "signatureRecords": [],
+        "clientFormTemplates": [
+          {
+            "id": "1",
+            "name": "1. Welcome/Introduction",
+            "subject": "Welcome to AMPCG",
+            "body": "Hello {{CLIENT_NAME}},\n\nWelcome to our organization. We are thrilled to have the opportunity to work with you and support your compliance needs.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "2",
+            "name": "2. Project Proposal",
+            "subject": "Your Project Proposal",
+            "body": "Dear {{CLIENT_NAME}},\n\nPlease review the attached proposal for our upcoming engagement. We have tailored this to your specific operational requirements.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "3",
+            "name": "3. Compliance Required",
+            "subject": "Action Required: Regulatory Compliance",
+            "body": "Dear Participant,\n\nPlease review the attached document. Immediate action is required to maintain your eligibility status in accordance with program guidelines.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "4",
+            "name": "4. Invoice Ready",
+            "subject": "Invoice Ready from AMPCG",
+            "body": "Hello {{CLIENT_NAME}},\n\nYour invoice is ready for payment. Please access our secure portal to remit payment at your earliest convenience.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "intake",
+            "name": "5. Client Intake Request",
+            "subject": "Invitation to Complete our Client Intake Form",
+            "body": "Dear {{CLIENT_NAME}},\n\nPlease complete our Client Intake Form at your earliest convenience by clicking the link below:\n\n{{FORM_URL}}\n\nWe look forward to hearing from you.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "directive",
+            "name": "6. Advance Directive Invite",
+            "subject": "Invitation to Complete our Advance Health Care Directive",
+            "body": "Dear {{CLIENT_NAME}},\n\nThis email is an invitation to complete your Advance Health Care Directive.\nOur secure online wizard makes the process simple and straightforward.\n\nTo get started, please visit the link below:\nhttps://directive.myadvancedirective.life\n\nSincerely,\n{{AGENT_NAME}}\nID: {{AGENT_EMP_ID}}",
+            "isEnabled": true
+          },
+          {
+            "id": "policy",
+            "name": "7. Policy Agreement Request",
+            "subject": "Action Required: Please Review and Sign Our Policy Agreement",
+            "body": "Dear {{CLIENT_NAME}},\n\nPlease review and sign our policy agreement at your earliest convenience by visiting the link below:\n\n{{FORM_URL}}\n\nYour agreement is important for our records.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "notarization",
+            "name": "8. Remote Notarization (RON)",
+            "subject": "Invitation: Remote Online Notarization with AMPCG & Proof®",
+            "body": "Dear {{CLIENT_NAME}},\n\nThis is an invitation to begin your Remote Online Notarization (RON) session for your documents with AMPCG.\n\nTo get started, please visit the link below:\nhttps://proof.ampcgllp.online\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "notarization_invoice",
+            "name": "9. RON w/ Invoice",
+            "subject": "Action Required: Invoice & Remote Notarization with AMPCG & Proof®",
+            "body": "Dear {{CLIENT_NAME}},\n\nThis email contains your invoice for Remote Online Notarization (RON) services and the invitation to begin your session.\n\nTo get started, please visit the link below:\nhttps://proof.ampcgllp.online\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "acquisition_proposal",
+            "name": "10. Acquisitions Proposal",
+            "subject": "AMPCG: Acquisitions Program Proposal",
+            "body": "Hello {{CLIENT_NAME}},\n\nFollowing our discussion, here is the acquisitions proposal for your review. We are eager to begin this new phase of project development.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "pre_audit_support",
+            "name": "11. Pre-Audit Support",
+            "subject": "Action Required: Pre-Audit Compliance Documentation",
+            "body": "Dear {{CLIENT_NAME}},\n\nWe need to prepare your files for the upcoming regulatory audit. Please review the attached requirements and provide the necessary data.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "outsourced_compliance",
+            "name": "12. Outsourced Compliance",
+            "subject": "Authorized Notice: Outsourced Compliance Services",
+            "body": "Dear {{CLIENT_NAME}},\n\nThis notice confirms the commencement of outsourced compliance monitoring for your portfolio. We look forward to ensuring your adherence to all local and federal standards.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "homebuyer_setup",
+            "name": "13. HUD Homebuyer Setup",
+            "subject": "HUD-HOME: Homebuyer Set Up Verification",
+            "body": "Dear {{CLIENT_NAME}},\n\nPlease verify the homebuyer setup details provided in the portal to finalize the enrollment record.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "community_service",
+            "name": "14. Community Service Letter",
+            "subject": "Official Verification: Community Service Completion",
+            "body": "Dear {{CLIENT_NAME}},\n\nThis letter verifies the successful completion of community service hours as recorded in our operational ledger.\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "assistance_application",
+            "name": "15. Assistance Application",
+            "subject": "AMPCG: Resident Assistance Application Link",
+            "body": "Hello {{CLIENT_NAME}},\n\nPlease use the link below to apply for resident assistance through our program portal:\n\n{{FORM_URL}}\n\nBest regards,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "lihtc_inquiry",
+            "name": "16. LIHTC Experience Evaluation",
+            "subject": "Compliance Inquiry: Resident Asset Evaluation",
+            "body": "Dear {{CLIENT_NAME}},\n\nTo ensure continued compliance with housing subsidy guidelines, please complete the asset evaluation questionnaire below:\n\n{{FORM_URL}}\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "lihtc_initial",
+            "name": "17. LIHTC Initial Certification",
+            "subject": "Initial Certification: Required Documentation",
+            "body": "Dear Participant,\n\nWe are beginning your initial certification process. Please access the portal below to provide the necessary income and asset verification:\n\n{{FORM_URL}}\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "lihtc_interim",
+            "name": "18. LIHTC Interim Recertification",
+            "subject": "Interim Recertification: Status Update Required",
+            "body": "Dear Participant,\n\nAn interim recertification has been triggered for your household. Please update your records here:\n\n{{FORM_URL}}\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          },
+          {
+            "id": "lihtc_annual",
+            "name": "19. LIHTC Annual Recertification",
+            "subject": "Annual Recertification: Eligibility Verification",
+            "body": "Dear Participant,\n\nIt is time for your annual eligibility review. Mandatory documentation must be submitted via the link below to maintain your status:\n\n{{FORM_URL}}\n\nSincerely,\n{{AGENT_NAME}}",
+            "isEnabled": true
+          }
+        ],
+        "formSubmissions": [],
+        "infoSpaceContent": "",
+        "notes": "",
+        "quickLogs": [
+          {
+            "id": "ql-1783546232455",
+            "timestamp": "2026-07-08T21:30:32.455Z",
+            "userId": "1",
+            "userName": "A.M.L. Penn",
+            "currentView": "Reports & Archive",
+            "note": "",
+            "timeInView": "Session Log",
+            "openTasksCount": 0
+          }
+        ],
+        "helpdeskTickets": [],
+        "lihtcProperties": [],
+        "lihtcDocuments": [],
+        "lihtcResourcesEmbedUrl": "https://sites.google.com/ampcgllp.online/lihtc-resources/home",
+        "tosSignaturesEmbedUrl": "https://docs.google.com/spreadsheets/d/1zT6uDvY_am2qvaJfXmScCel8PVyu5XUIdwz9klgyZ60/htmlembed",
+        "monthlyBudget": 20000,
+        "annualBudget": {
+          "fiscalYear": 2024,
+          "lastRevised": "2026-06-13T03:51:55.109Z",
+          "revisedBy": "System Architect",
+          "categories": [
+            {
+              "id": "supplies",
+              "name": "Supplies",
+              "description": "Office inventory, materials, and specialized program supplies.",
+              "monthlyAllocations": [
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500
+              ]
+            },
+            {
+              "id": "administrative",
+              "name": "Administrative",
+              "description": "Executive payroll, internal management, and office lease.",
+              "monthlyAllocations": [
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000,
+                8000
+              ]
+            },
+            {
+              "id": "marketing",
+              "name": "Marketing",
+              "description": "Campaigns, digital outreach, and brand positioning.",
+              "monthlyAllocations": [
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500,
+                2500
+              ]
+            },
+            {
+              "id": "operations",
+              "name": "Operations",
+              "description": "Technical infrastructure, security monitoring, and utilities.",
+              "monthlyAllocations": [
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000,
+                4000
+              ]
+            },
+            {
+              "id": "domain",
+              "name": "Domain",
+              "description": "Domain registration, hosting renewals, and SSL certifications.",
+              "monthlyAllocations": [
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500
+              ]
+            },
+            {
+              "id": "insurance",
+              "name": "Insurance",
+              "description": "General liability, professional indemnity, and property insurance premiums.",
+              "monthlyAllocations": [
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200,
+                1200
+              ]
+            },
+            {
+              "id": "lendable_insurance",
+              "name": "Lendable Insurance",
+              "description": "Specific insurance allocations related to lending and credit protection.",
+              "monthlyAllocations": [
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800,
+                800
+              ]
+            },
+            {
+              "id": "other_expenses",
+              "name": "Other Expenses",
+              "description": "Miscellaneous operational costs and emergency reserves.",
+              "monthlyAllocations": [
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500,
+                1500
+              ]
+            }
+          ]
+        },
+        "monthlyCloseReports": [],
+        "processedPayments": [],
+        "lastDailyReportDate": "2026-07-12",
+        "lastDailyReportTimestamp": "6/15/2026, 3:06:38 PM",
+        "lastDailyReportUserId": 1,
+        "showFloatingClock": false,
+        "callLogs": [],
+        "isInitialCloseCompleted": false,
+        "lifelineEnrollments": [],
+        "chatSessions": [],
+        "supportStatus": "available",
+        "lastDailyStats": {
+          "date": "2026-06-13",
+          "totalInvoiced": 0,
+          "completedItems": 0,
+          "completedTasks": 1,
+          "tenure": "7.50",
+          "sentEmails": 0,
+          "receivedEmails": 2,
+          "callLogs": 0,
+          "leadInteractions": 0
+        }
+      }
+    }
+  },
+  "metadata": {
+    "schemaVersion": "2.0.0",
+    "platform": "WeVerify CMS LIHTC Engine",
+    "conductedBy": "Automated Routine Scheduler"
+  }
+}

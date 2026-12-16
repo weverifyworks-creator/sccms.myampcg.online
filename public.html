@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Image Viewer</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f0f2f5; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+        .container { text-align: center; background-color: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        img { max-width: 90vw; max-height: 80vh; margin-top: 1rem; border-radius: 4px; }
+        h1 { color: #d32f2f; }
+        h2 { color: #333; }
+        p { color: #555; }
+    </style>
+</head>
+<body>
+    <div id="content" class="container">
+        <p>Loading...</p>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contentContainer = document.getElementById('content');
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const fileId = params.get('id');
+
+                if (!fileId) {
+                    throw new Error("No file ID provided in the URL.");
+                }
+
+                const storedFiles = localStorage.getItem('managedFiles');
+                if (!storedFiles) {
+                    throw new Error("No files found in storage. Ensure you are accessing this from the correct domain.");
+                }
+
+                const allFiles = JSON.parse(storedFiles);
+                const file = allFiles.find(f => f.id === fileId);
+
+                if (file && file.isPublic === true && file.content && file.type.startsWith('image/')) {
+                    document.title = file.name;
+                    contentContainer.innerHTML = `
+                        <h2>${file.name}</h2>
+                        <img src="${file.content}" alt="${file.name}" />
+                    `;
+                } else {
+                    throw new Error("The requested image was not found, is not public, or is not an image file.");
+                }
+
+            } catch (error) {
+                document.title = 'Error';
+                contentContainer.innerHTML = `
+                    <h1>Access Denied</h1>
+                    <p>${error.message || 'An error occurred while trying to load the image.'}</p>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

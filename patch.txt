@@ -1,0 +1,65 @@
+<<<<
+                <div className={`flex items-center p-4 border-b border-gray-700 ${isExpanded ? 'justify-between' : 'justify-center'}`}>
+                    {isExpanded && <h2 className="text-xl font-bold">Navigation</h2>}
+                    <button onClick={() => setIsExpanded(!isExpanded)} title={isExpanded ? 'Collapse' : 'Expand'} className="p-2 rounded-md hover:bg-gray-700">
+                        {isExpanded ? '‹' : '›'}
+                    </button>
+                </div>
+====
+                <div className={`flex items-center p-4 border-b border-gray-700 ${isExpanded ? 'justify-between' : 'justify-center'} relative overflow-hidden`}>
+                    {isExpanded && (
+                        <video src="https://www.ampcgfoundation.org/img/acgaanimation.mp4" autoPlay loop muted playsInline className="h-10 w-auto" />
+                    )}
+                    {!isExpanded && (
+                        <video src="https://www.ampcgfoundation.org/img/acgaanimation.mp4" autoPlay loop muted playsInline className="h-8 w-auto absolute opacity-50 pointer-events-none" style={{ left: '-50%' }} />
+                    )}
+                    <button onClick={() => setIsExpanded(!isExpanded)} title={isExpanded ? 'Collapse' : 'Expand'} className="p-2 rounded-md hover:bg-gray-700 z-10">
+                        {isExpanded ? '‹' : '›'}
+                    </button>
+                </div>
+>>>>
+<<<<
+                <nav className="flex-1 overflow-y-auto p-2 space-y-1">
+                    <button
+                        onClick={() => onNavSelect('Dashboard')}
+                        title="Dashboard"
+                        className={`w-full flex items-center gap-4 p-3 rounded-md text-left transition-colors ${activeView === 'Dashboard' ? 'bg-blue-600' : 'hover:bg-gray-700'} ${!isExpanded ? 'justify-center' : ''}`}
+                    >
+                        <span className="text-xl">🏠</span>
+                        {isExpanded && <span className="font-semibold">Dashboard</span>}
+                    </button>
+                    <button
+                        onClick={() => onAction('toggleCorpContact')}
+                        title="Corp Contact"
+                        className={`w-full flex items-center gap-4 p-3 rounded-md text-left transition-colors hover:bg-gray-700 ${!isExpanded ? 'justify-center' : ''}`}
+                    >
+                        <span className="text-xl">📞</span>
+                        {isExpanded && <span className="font-semibold">Corp Contact</span>}
+                    </button>
+                    {cards.map(card => (
+                        <button 
+                            key={card.name}
+                            onClick={() => onNavSelect(card.name)}
+                            title={card.name}
+                            className={`w-full flex items-center gap-4 p-3 rounded-md text-left transition-colors ${activeView === card.name ? 'bg-blue-600' : 'hover:bg-gray-700'} ${!isExpanded ? 'justify-center' : ''}`}
+                        >
+                            <span className="text-xl">{card.icon}</span>
+                            {isExpanded && <span className="font-semibold truncate">{card.name}</span>}
+                        </button>
+                    ))}
+                </nav>
+====
+                <nav className="flex-1 overflow-y-auto p-2 space-y-1">
+                    {cards.filter(card => ['AMP LIHTC Compliance', 'Helpdesk', 'File Manager'].includes(card.name)).map(card => (
+                        <button 
+                            key={card.name}
+                            onClick={() => onNavSelect(card.name)}
+                            title={card.name}
+                            className={`w-full flex items-center gap-4 p-3 rounded-md text-left transition-colors ${activeView === card.name ? 'bg-blue-600' : 'hover:bg-gray-700'} ${!isExpanded ? 'justify-center' : ''}`}
+                        >
+                            <span className="text-xl">{card.icon}</span>
+                            {isExpanded && <span className="font-semibold truncate">{card.name}</span>}
+                        </button>
+                    ))}
+                </nav>
+>>>>

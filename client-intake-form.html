@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMPCG | Website & Marketing Project Intake</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body { background-color: #f7fafc; }
+      input:focus, textarea:focus, select:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px #6366f1;
+        border-color: #6366f1;
+      }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-4xl">
+        <header class="text-center mb-8">
+            <img src="/amp_compliance_cms_logo.png" alt="AMPCG Project Intake Form Logo" class="w-64 h-auto mx-auto mb-6" />
+            <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900">Website & Marketing Project Intake Form</h1>
+            <p class="mt-3 text-lg text-gray-600">Let's build something great together. Please fill out the form below to help us understand your project.</p>
+        </header>
+
+        <main id="intake-form-container" class="bg-white rounded-xl shadow-2xl p-6 sm:p-8 lg:p-12 border-t-8 border-blue-600">
+            <div id="success-message" class="hidden text-center">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+
+            <form id="intake-form" action="https://script.google.com/macros/s/AKfycbz7sfpipmVPJ7u6aDDQrvkGkAVywXax6D7zKBlnJKcXkJ5Or84aJY65UpiBbgNwwp7ubQ/exec" method="POST">
+                
+                <fieldset class="mb-8">
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">Contact Information</legend>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="fullName" class="block text-gray-700 font-medium mb-2">Full Name*</label>
+                            <input type="text" id="fullName" name="fullName" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200" required>
+                        </div>
+                        <div>
+                            <label for="companyName" class="block text-gray-700 font-medium mb-2">Company Name</label>
+                            <input type="text" id="companyName" name="companyName" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address*</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mb-8">
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">About Your Business</legend>
+                    <div class="space-y-6">
+                        <div>
+                            <label for="businessDescription" class="block text-gray-700 font-medium mb-2">Briefly describe your business or organization.*</label>
+                            <textarea id="businessDescription" name="businessDescription" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200 resize-none" required></textarea>
+                        </div>
+                        <div>
+                            <label for="productsServices" class="block text-gray-700 font-medium mb-2">What are your primary products or services?*</label>
+                            <textarea id="productsServices" name="productsServices" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200 resize-none" required></textarea>
+                        </div>
+                        <div>
+                            <label for="targetAudience" class="block text-gray-700 font-medium mb-2">Who is your target audience?*</label>
+                            <textarea id="targetAudience" name="targetAudience" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200 resize-none" required></textarea>
+                        </div>
+                        <div>
+                            <label for="competitors" class="block text-gray-700 font-medium mb-2">List your main competitors (URLs if possible).</label>
+                            <textarea id="competitors" name="competitors" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200 resize-none"></textarea>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mb-8">
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">Website Project Details</legend>
+                    <div class="space-y-6">
+                        <div>
+                            <label for="currentUrl" class="block text-gray-700 font-medium mb-2">Current Website URL (if any)</label>
+                            <input type="url" id="currentUrl" name="currentUrl" placeholder="https://www.example.com" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-medium mb-2">What is the primary goal of the new website?* <span class="text-sm font-normal text-gray-500">(Check all that apply)</span></label>
+                            <div class="space-y-2 mt-2">
+                               <div class="flex items-center"><input type="checkbox" id="goalLeads" name="websiteGoals" value="Generate Leads" class="h-4 w-4"><label for="goalLeads" class="ml-3 text-gray-700">Generate Leads</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="goalSales" name="websiteGoals" value="Sell Products (E-commerce)" class="h-4 w-4"><label for="goalSales" class="ml-3 text-gray-700">Sell Products (E-commerce)</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="goalInfo" name="websiteGoals" value="Provide Information / Portfolio" class="h-4 w-4"><label for="goalInfo" class="ml-3 text-gray-700">Provide Information / Portfolio</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="goalCommunity" name="websiteGoals" value="Build a Community / Membership" class="h-4 w-4"><label for="goalCommunity" class="ml-3 text-gray-700">Build a Community / Membership</label></div>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                 <fieldset class="mb-8">
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">Marketing Project Details</legend>
+                    <div class="space-y-6">
+                         <div>
+                            <label class="block text-gray-700 font-medium mb-2">What are your main marketing goals? <span class="text-sm font-normal text-gray-500">(Check all that apply)</span></label>
+                            <div class="space-y-2 mt-2">
+                               <div class="flex items-center"><input type="checkbox" id="marketingAwareness" name="marketingGoals" value="Increase Brand Awareness" class="h-4 w-4"><label for="marketingAwareness" class="ml-3 text-gray-700">Increase Brand Awareness</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="marketingTraffic" name="marketingGoals" value="Drive Traffic to Website" class="h-4 w-4"><label for="marketingTraffic" class="ml-3 text-gray-700">Drive Traffic to Website</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="marketingLeads" name="marketingGoals" value="Generate Leads or Sales" class="h-4 w-4"><label for="marketingLeads" class="ml-3 text-gray-700">Generate Leads or Sales</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="marketingSocial" name="marketingGoals" value="Grow Social Media Following" class="h-4 w-4"><label for="marketingSocial" class="ml-3 text-gray-700">Grow Social Media Following</label></div>
+                               <div class="flex items-center"><input type="checkbox" id="marketingSeo" name="marketingGoals" value="Improve Search Engine Ranking (SEO)" class="h-4 w-4"><label for="marketingSeo" class="ml-3 text-gray-700">Improve Search Engine Ranking (SEO)</label></div>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mb-8">
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">Budget & Timeline</legend>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="budget" class="block text-gray-700 font-medium mb-2">Estimated monthly marketing budget?*</label>
+                            <select id="budget" name="budget" class="w-full px-4 py-2 border border-gray-300 rounded-lg bg-white" required>
+                                <option value="" disabled selected>Please select a range</option>
+                                <option value="< $500 / month">&lt; $500 / month</option>
+                                <option value="$500 - $1,500 / month">$500 - $1,500 / month</option>
+                                <option value="$1,500 - $3,000 / month">$1,500 - $3,000 / month</option>
+                                <option value="$3,000 - $5,000 / month">$3,000 - $5,000 / month</option>
+                                <option value="> $5,000 / month">&gt; $5,000 / month</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="deadline" class="block text-gray-700 font-medium mb-2">Desired project completion date?</label>
+                            <input type="date" id="deadline" name="deadline" class="w-full px-4 py-2 border border-gray-300 rounded-lg">
+                        </div>
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend class="text-2xl font-bold text-blue-700 mb-4 border-b-2 border-blue-200 pb-2 w-full">Additional Information</legend>
+                    <div>
+                        <label for="additionalInfo" class="block text-gray-700 font-medium mb-2">Is there anything else you'd like to share?</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="5" class="w-full px-4 py-2 border border-gray-300 rounded-lg transition duration-200 resize-none"></textarea>
+                    </div>
+                </fieldset>
+
+                <div class="mt-10 text-center">
+                    <button type="submit" class="w-full sm:w-auto bg-blue-600 text-white font-bold py-3 px-12 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition duration-200 shadow-lg text-lg">
+                        Submit Project Inquiry
+                    </button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script>
+        /**
+         * =================================================================================
+         * UNIFIED GOOGLE APPS SCRIPT INSTRUCTIONS
+         * =================================================================================
+         * This form now uses the main, unified backend script for the portal.
+         *
+         * 1.  An administrator must deploy the script found in the project's
+         *     `/google-apps-script/Code.gs` file.
+         *
+         * 2.  The script must be deployed as a Web App, bound to the main
+         *     Google Sheet for the portal.
+         *
+         * 3.  The resulting Web App URL should be pasted into the `action` attribute
+         *     of the <form> tag above.
+         *
+         * For detailed instructions, see the comments in `/services/emailService.ts`.
+         * =================================================================================
+         */
+        const form = document.getElementById('intake-form');
+        const formContainer = document.getElementById('intake-form-container');
+        const successMessage = document.getElementById('success-message');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(form);
+            const formObject = {
+                action: 'clientIntake' // Add action for the master script
+            };
+
+            formData.forEach((value, key) => {
+                if (formObject.hasOwnProperty(key)) {
+                    if (!Array.isArray(formObject[key])) {
+                        formObject[key] = [formObject[key]];
+                    }
+                    formObject[key].push(value);
+                } else {
+                    formObject[key] = value;
+                }
+            });
+
+            if (formObject.websiteGoals) {
+                formObject.websiteGoals = Array.isArray(formObject.websiteGoals) ? formObject.websiteGoals.join(', ') : formObject.websiteGoals;
+            }
+             if (formObject.marketingGoals) {
+                formObject.marketingGoals = Array.isArray(formObject.marketingGoals) ? formObject.marketingGoals.join(', ') : formObject.marketingGoals;
+            }
+
+            fetch(form.action, {
+                method: 'POST',
+                mode: 'cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(formObject),
+                redirect: 'follow'
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    form.style.display = 'none';
+                    successMessage.style.display = 'block';
+                    successMessage.innerHTML = `
+                        <h2 class="text-2xl font-bold text-green-600 mb-4">Thank You!</h2>
+                        <p class="text-gray-700">Your submission has been received. Sending confirmation email...</p>
+                    `;
+                    formContainer.scrollIntoView({ behavior: 'smooth' });
+
+                    // Send confirmation email
+                    const emailPayload = {
+                        action: 'sendEmail',
+                        to: formObject.email,
+                        subject: 'Your AMPCG Project Inquiry has been Received',
+                        body: `Dear ${formObject.fullName},\n\nThank you for your interest in AMPCG. We have successfully received your project inquiry.\n\nAn agent will review your submission and contact you shortly to discuss the next steps.\n\nBest regards,\nThe AMPCG Team`
+                    };
+
+                    fetch(form.action, {
+                        method: 'POST',
+                        mode: 'cors',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(emailPayload)
+                    })
+                    .then(emailResponse => emailResponse.json())
+                    .then(emailData => {
+                        if (emailData.success) {
+                             successMessage.innerHTML = `
+                                <h2 class="text-2xl font-bold text-green-600 mb-4">Thank You!</h2>
+                                <p class="text-gray-700">Your submission has been received. A confirmation email has been sent to ${formObject.email}. An agent will be in touch shortly.</p>
+                             `;
+                        } else {
+                            throw new Error(emailData.error || 'Unknown email error');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Confirmation email failed to send:', error);
+                        successMessage.innerHTML = `
+                            <h2 class="text-2xl font-bold text-yellow-600 mb-4">Submission Received!</h2>
+                            <p class="text-gray-700">Your project inquiry was successfully submitted. However, we were unable to send a confirmation email at this time. An agent will still be in touch shortly.</p>
+                        `;
+                    });
+
+                } else {
+                    console.error('Submission error:', data.error);
+                    alert('Oops! There was a problem submitting your form.');
+                }
+            }).catch(error => {
+                console.error('Fetch error:', error);
+                alert('Oops! There was a problem submitting your form due to a network error.');
+            });
+        });
+    </script>
+</body>
+</html>

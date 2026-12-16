@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Health Care Directive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8 flex justify-center items-start min-h-screen">
+    <div class="container max-w-4xl space-y-8">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-blue-800">Advance Health Care Directive</h1>
+            <p class="text-gray-600 mt-2">A guide to document your wishes for future medical care.</p>
+        </header>
+
+        <main id="form-container" class="space-y-8">
+             <div id="success-message" class="hidden text-center bg-white p-12 rounded-lg shadow-lg">
+                <h2 class="text-2xl font-bold text-green-600 mb-4">Thank You!</h2>
+                <p class="text-gray-700">Your submission has been received. You may now close this window.</p>
+            </div>
+
+            <form id="healthCareForm" class="space-y-8" action="https://script.google.com/macros/s/AKfycbwBLn0wCtjgtVh7t_km8weunn9xzHmx4kgZ3slvmmA52AxzH4QGD4W6b-FfNEICoV7k/exec" method="POST">
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4 pb-2 border-b">Part 1: Principal Information</h2>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Full Legal Name*</label>
+                            <input type="text" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm" required />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700">Principal Email Address*</label>
+                            <input type="email" name="principalEmail" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm" required />
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <label class="block text-sm font-medium text-gray-700">Full Address*</label>
+                        <input type="text" name="address" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm" required />
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                     <h2 class="text-xl font-bold text-gray-800 mb-4 pb-2 border-b">Part 2: Choosing Your Health Care Agent</h2>
+                     <h3 class="text-lg font-semibold text-gray-800 mb-2">Primary Health Care Agent</h3>
+                     <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" name="primaryAgentName" placeholder="Full Name" class="mt-1 block w-full" />
+                        <input type="text" name="primaryAgentAddress" placeholder="Address" class="mt-1 block w-full" />
+                     </div>
+                </div>
+
+                 <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4 pb-2 border-b">Part 3: Health Care Wishes (Living Will)</h2>
+                     <h3 class="text-lg font-semibold text-gray-800">Scenario A: Terminal Condition</h3>
+                    <div class="space-y-2 mt-2">
+                        <label class="font-medium text-gray-700">Life-Sustaining Treatment:</label>
+                        <select name="terminalLifeSupport" class="w-full mt-1"><option value="">Select...</option><option value="yes">YES</option><option value="no">NO</option><option value="agent">AGENT decides</option></select>
+                    </div>
+                     <div class="space-y-2 mt-4">
+                        <label class="font-medium text-gray-700">Artificial Nutrition/Hydration:</label>
+                         <select name="terminalNutrition" class="w-full mt-1"><option value="">Select...</option><option value="yes">YES</option><option value="no">NO</option><option value="agent">AGENT decides</option></select>
+                    </div>
+                </div>
+                
+                 <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4 pb-2 border-b">Part 4: After Death Decisions</h2>
+                    <div class="space-y-2">
+                        <label class="font-medium text-gray-700">Organ Donation:</label>
+                        <select name="organDonation" class="w-full mt-1"><option value="">Select...</option><option value="no">NO</option><option value="yes">YES, AGENT decides</option></select>
+                    </div>
+                     <div class="space-y-2 mt-4">
+                        <label class="font-medium text-gray-700">Final Arrangements:</label>
+                        <select name="finalArrangements" class="w-full mt-1"><option value="">Select...</option><option value="agent">AGENT decides</option><option value="specific">I have instructions</option></select>
+                    </div>
+                    <textarea name="finalArrangementsText" placeholder="Specific instructions..." rows="3" class="w-full mt-2"></textarea>
+                </div>
+
+                <div class="flex justify-center mt-10">
+                    <button type="submit" class="w-full md:w-auto px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow-lg hover:bg-blue-700">Submit My Directive</button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script>
+        /**
+         * =================================================================================
+         * UNIFIED GOOGLE APPS SCRIPT INSTRUCTIONS
+         * =================================================================================
+         * This form now uses the main, unified backend script for the portal.
+         *
+         * 1.  An administrator must deploy the script found in the project's
+         *     `/google-apps-script/Code.gs` file.
+         *
+         * 2.  The script must be deployed as a Web App, bound to the main
+         *     Google Sheet for the portal.
+         *
+         * 3.  The resulting Web App URL should be pasted into the `action` attribute
+         *     of the <form> tag above.
+         *
+         * For detailed instructions, see the comments in `/services/emailService.ts`.
+         * =================================================================================
+         */
+        const form = document.getElementById('healthCareForm');
+        const formContainer = document.getElementById('form-container');
+        const successMessage = document.getElementById('success-message');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(form);
+            const formObject = {
+                action: 'advanceDirective' // Add action for the master script
+            };
+            formData.forEach((value, key) => { formObject[key] = value; });
+
+            fetch(form.action, {
+                method: 'POST',
+                mode: 'cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(formObject),
+                redirect: 'follow'
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    form.style.display = 'none';
+                    successMessage.style.display = 'block';
+                    formContainer.scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    alert('Oops! There was a problem submitting your form.');
+                }
+            }).catch(error => {
+                alert('Oops! There was a problem submitting your form due to a network error.');
+            });
+        });
+    </script>
+</body>
+</html>

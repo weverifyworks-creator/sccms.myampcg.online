@@ -1,0 +1,11 @@
+{
+  "name": "01.24of AMPCG Administrative & Compliance Portal",
+  "description": "A central hub for AMPCG agents to access resources, manage clients, handle invoicing, log work, and utilize an AI assistant for productivity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

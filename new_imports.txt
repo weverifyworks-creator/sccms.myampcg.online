@@ -1,0 +1,16 @@
+import React, { useState, useEffect, useMemo, useRef } from 'react';
+import * as XLSX from 'xlsx';
+import { GoogleGenAI, Type } from "@google/genai";
+import { 
+import { useNavigate } from 'react-router-dom';
+import Draggable from 'react-draggable';
+import JurisDraftApp from '../../jurisdraft/App';
+import ProjectGrantWriter from '../../../components/ProjectGrantWriter';
+import SamGovIntegration from '../components/SamGovIntegration';
+import { ClientIntakeBatch } from '../components/ClientIntakeBatch';
+import { db, collection, getDocs, setDoc, updateDoc, deleteDoc, doc, onSnapshot, getDoc, writeBatch } from '../src/services/storage';
+import { searchContactInfo } from '../services/searchService';
+import { CallQueueDashboard } from '../components/CallQueueDashboard';
+import { AircallWidget } from '../components/AircallWidget';
+import { 
+import { motion, AnimatePresence } from 'motion/react';

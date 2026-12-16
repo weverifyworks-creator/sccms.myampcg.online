@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/amp_compliance_cms_logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>www.AMPCG.Online Administrative &amp; Subsidy Compliance Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes pulse-glow {
+        0% { text-shadow: 0 0 5px #ffc107; }
+        50% { text-shadow: 0 0 20px #ffc107, 0 0 40px #ffc107; }
+        100% { text-shadow: 0 0 5px #ffc107; }
+      }
+      .animate-pulse-glow {
+        animation: pulse-glow 5s infinite;
+      }
+      @keyframes fade-in-fast {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+      }
+      .animate-fade-in-fast {
+        animation: fade-in-fast 0.1s ease-out;
+      }
+      @keyframes fade-out-item {
+        from {
+            opacity: 1;
+            transform: scale(1);
+            max-height: 100px; /* A suitable large value */
+        }
+        to {
+            opacity: 0;
+            transform: scale(0.95);
+            max-height: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            margin-top: 0;
+            margin-bottom: 0;
+            border-width: 0;
+        }
+      }
+      .animate-fade-out-item {
+        animation: fade-out-item 0.5s ease-out forwards;
+        overflow: hidden;
+      }
+      @keyframes pulse-dot {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(0,0,0,0.4); }
+        50% { box-shadow: 0 0 0 5px rgba(0,0,0,0); }
+      }
+      .animate-pulse-dot {
+        animation: pulse-dot 1.5s infinite;
+      }
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+      /* Responsive video container */
+      .video-responsive {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      }
+      .video-responsive iframe, .video-responsive div {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+      }
+      /* Stamp styles */
+      .stamp {
+        border-width: 4px;
+        border-style: double;
+        padding: 8px 16px;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        text-transform: uppercase;
+        border-radius: 4px;
+        transform: rotate(-10deg);
+        opacity: 0.8;
+        pointer-events: none;
+        user-select: none;
+        display: inline-block;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.8);
+      }
+      .stamp-preview {
+        border-style: dashed;
+        opacity: 0.6;
+      }
+      .stamp-date {
+        font-size: 0.8em;
+        margin-top: 4px;
+        font-weight: normal;
+      }
+      /* Custom styles for the Info Space content */
+      .info-space-content h1, .info-space-content h2, .info-space-content h3 { font-weight: bold; margin-bottom: 0.75em; line-height: 1.2; color: #000000; }
+      .info-space-content h1 { font-size: 1.875rem; }
+      .info-space-content h2 { font-size: 1.5rem; }
+      .info-space-content h3 { font-size: 1.25rem; }
+      .info-space-content p { margin-bottom: 1em; line-height: 1.6; color: #000000; }
+      .info-space-content a { color: #2563EB; text-decoration: underline; }
+      .info-space-content img { max-width: 100%; height: auto; border-radius: 0.5rem; margin-top: 1em; margin-bottom: 1em; }
+      .info-space-content ul, .info-space-content ol { margin-left: 1.5em; margin-bottom: 1em; list-style-position: inside; }
+      .info-space-content li { margin-bottom: 0.5em; }
+      .info-space-content strong, .info-space-content b { font-weight: bold; }
+      .info-space-content em, .info-space-content i { font-style: italic; }
+      @media print {
+        @page {
+          size: portrait;
+          margin: 10mm;
+        }
+        html, body {
+          background: #ffffff !important;
+          color: #000000 !important;
+          height: auto !important;
+          min-height: 100% !important;
+          overflow: visible !important;
+        }
+        body * {
+          visibility: hidden;
+        }
+        .printable-area, .printable-area *, 
+        #printable-area, #printable-area *,
+        [id*="printable"], [id*="printable"] *,
+        .print-container, .print-container * {
+          visibility: visible !important;
+        }
+        .printable-area, #printable-area, [id*="printable"], .print-container {
+          position: absolute !important;
+          left: 0 !important;
+          top: 0 !important;
+          width: 100% !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          background: #ffffff !important;
+          color: #000000 !important;
+          box-shadow: none !important;
+          border: none !important;
+          padding: 0 !important;
+          margin: 0 !important;
+        }
+        div:has([id*="printable"]), div:has(.printable-area) {
+          position: static !important;
+          background: transparent !important;
+          overflow: visible !important;
+          max-height: none !important;
+          height: auto !important;
+        }
+        .no-print, .print-hide, nav, header:not(.printable-header), aside, button:not(.print-keep), select, .no-print * {
+          display: none !important;
+        }
+        .printable-area *, [id*="printable"] *, .print-container * {
+          background-color: transparent !important;
+          color: #000000 !important;
+          box-shadow: none !important;
+          text-shadow: none !important;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body class="bg-gray-100">
+    <div id="root"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "JurisDraft AI",
+  "description": "A professional-grade legal motion drafting assistant that leverages Gemini 3 Pro with Google Search grounding to generate high-quality, research-backed legal documents.",
+  "requestFramePermissions": []
+}

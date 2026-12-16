@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JurisDraft AI - Legal Drafting Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .serif-font {
+            font-family: 'Libre Baskerville', serif;
+        }
+        .monospace-font {
+            font-family: 'Courier Prime', monospace;
+        }
+        
+        /* Pleading Paper Styling */
+        .pleading-paper {
+            background-color: white;
+            position: relative;
+            padding-left: 1.5in;
+            padding-right: 1in;
+            padding-top: 1in;
+            padding-bottom: 1in;
+            min-height: 11in;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            line-height: 2; /* Professional legal spacing */
+            color: #1a1a1a;
+        }
+
+        .pleading-paper::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 1.25in;
+            bottom: 0;
+            width: 2px;
+            border-left: 1px solid #e2e8f0;
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .line-numbers {
+            position: absolute;
+            top: 1in;
+            left: 0.5in;
+            width: 0.5in;
+            text-align: right;
+            color: #94a3b8;
+            font-family: 'Courier Prime', monospace;
+            font-size: 12px;
+            line-height: 28px; /* Must match the content's line height */
+            user-select: none;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-area, #printable-area * {
+                visibility: visible;
+            }
+            #printable-area {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                padding: 0 !important;
+                margin: 0 !important;
+                box-shadow: none !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .pleading-paper {
+                box-shadow: none !important;
+                border: none !important;
+            }
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+services:
+  weverify-portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: weverify-portal
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - SMTP_HOST=${SMTP_HOST:-mail.spacemail.com}
+      - SMTP_PORT=${SMTP_PORT:-465}
+      - SMTP_USER=${SMTP_USER:-helpdesk@myampcg.online}
+      - SMTP_PASS=${SMTP_PASS:-}
+      - IMAP_HOST=${IMAP_HOST:-mail.spacemail.com}
+      - IMAP_PORT=${IMAP_PORT:-993}
+      - IMAP_SECURE=${IMAP_SECURE:-true}
+      - IMAP_USER=${IMAP_USER:-helpdesk@myampcg.online}
+      - IMAP_PASS=${IMAP_PASS:-}
+      - POP3_HOST=${POP3_HOST:-mail.spacemail.com}
+      - POP3_PORT=${POP3_PORT:-995}
+      - POP3_SECURE=${POP3_SECURE:-true}
+      - POP3_USER=${POP3_USER:-helpdesk@myampcg.online}
+      - POP3_PASS=${POP3_PASS:-}
+      - STRIPE_SECRET_KEY=${STRIPE_SECRET_KEY:-}
+      - VITE_STRIPE_PUBLISHABLE_KEY=${VITE_STRIPE_PUBLISHABLE_KEY:-}
+      - VITE_GEMINI_API_KEY=${VITE_GEMINI_API_KEY:-}
+    volumes:
+      - ./db.json:/app/db.json
